@@ -1,0 +1,281 @@
+2024-06-04 18:19:14,270 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-06-04 19:19:05,916 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-06-05 18:52:11,663 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2024-06-06 11:47:35,368 [Worker-3: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-06-06 11:48:31,212 [Worker-13: Creating project "com.jdbcDemo"] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.jdbcDemo:com.jdbcDemo:0.0.1-SNAPSHOT @ D:\JSPadvJAVA\com.jdbcDemo\pom.xml.
+2024-06-06 11:48:33,786 [Worker-13: Creating project "com.jdbcDemo"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /com.jdbcDemo/src/main/java
+2024-06-06 11:48:33,788 [Worker-13: Creating project "com.jdbcDemo"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /com.jdbcDemo/src/main/resources
+2024-06-06 11:48:33,790 [Worker-13: Creating project "com.jdbcDemo"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /com.jdbcDemo/src/test/java
+2024-06-06 11:48:33,791 [Worker-13: Creating project "com.jdbcDemo"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /com.jdbcDemo/src/test/resources
+2024-06-06 11:48:34,432 [Worker-1: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-06 11:48:34,441 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-06-06 11:48:34,448 [Worker-1: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-06 11:48:34,449 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-06-06 11:48:52,224 [Worker-5: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2024-06-06 11:48:52,665 [Worker-5: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.jdbcDemo:com.jdbcDemo:0.0.1-SNAPSHOT @ D:\JSPadvJAVA\com.jdbcDemo\pom.xml.
+2024-06-06 11:48:52,939 [Worker-5: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /com.jdbcDemo/src/main/java
+2024-06-06 11:48:52,939 [Worker-5: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /com.jdbcDemo/src/main/resources
+2024-06-06 11:48:52,940 [Worker-5: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /com.jdbcDemo/src/test/java
+2024-06-06 11:48:52,941 [Worker-5: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /com.jdbcDemo/src/test/resources
+2024-06-06 11:48:53,057 [Worker-5: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 0.00 sec, update config takes 0.00 sec 
+2024-06-06 11:48:53,198 [Worker-11: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-06 11:48:53,200 [Worker-11: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-06-06 11:48:53,208 [Worker-11: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-06 11:48:53,209 [Worker-11: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-06-06 11:49:13,760 [Worker-3: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-06 11:49:13,765 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-06-06 11:49:13,770 [Worker-3: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-06 11:49:13,772 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-06-06 11:49:29,719 [Worker-2: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2024-06-06 11:49:30,121 [Worker-2: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.jdbcDemo:com.jdbcDemo:0.0.1-SNAPSHOT @ D:\JSPadvJAVA\com.jdbcDemo\pom.xml.
+2024-06-06 11:49:30,334 [Worker-2: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /com.jdbcDemo/src/main/java
+2024-06-06 11:49:30,334 [Worker-2: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /com.jdbcDemo/src/main/resources
+2024-06-06 11:49:30,335 [Worker-2: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /com.jdbcDemo/src/test/java
+2024-06-06 11:49:30,336 [Worker-2: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /com.jdbcDemo/src/test/resources
+2024-06-06 11:49:30,517 [Worker-2: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 0.00 sec, update config takes 0.00 sec 
+2024-06-06 11:49:30,661 [Worker-2: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-06 11:49:30,663 [Worker-2: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-06-06 11:49:30,670 [Worker-2: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-06 11:49:30,672 [Worker-2: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-06-06 11:51:24,242 [Worker-0: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.jdbcDemo:com.jdbcDemo:0.0.1-SNAPSHOT @ D:\JSPadvJAVA\com.jdbcDemo\pom.xml.
+2024-06-06 11:51:24,525 [Worker-0: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-06 11:51:24,529 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-06-06 11:51:24,538 [Worker-0: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-06 11:51:24,540 [Worker-0: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-06-06 11:54:19,074 [Worker-7: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-06 11:54:19,075 [Worker-7: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-06-06 11:54:19,087 [Worker-7: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-06 11:54:19,089 [Worker-7: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-06-06 20:00:53,885 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2024-06-06 20:01:35,954 [Worker-3: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-06 20:01:35,963 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-06-06 20:01:35,972 [Worker-3: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-06 20:01:35,973 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-06-11 21:18:23,118 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2024-06-12 06:29:27,769 [Worker-3: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-06-12 10:28:43,427 [Worker-3: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-06-17 17:24:28,049 [Worker-3: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2024-06-17 17:24:30,304 [Worker-3: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Updating Gradle version information cache failed. Using outdated cache.
+2024-06-19 12:43:11,406 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-06-19 12:43:46,258 [Worker-5: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-19 12:43:46,288 [Worker-5: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-06-19 12:43:46,299 [Worker-5: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-19 12:43:46,302 [Worker-5: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-06-19 14:13:33,757 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-06-19 17:18:43,953 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-06-20 11:07:30,068 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-06-21 01:23:26,497 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-06-21 01:41:43,659 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-06-23 17:43:56,192 [Worker-3: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2024-06-23 17:43:57,764 [Worker-3: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Updating Gradle version information cache failed. Using outdated cache.
+2024-06-25 16:47:41,674 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2024-06-25 20:33:15,277 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-06-26 06:44:27,458 [Worker-3: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-06-28 10:10:00,782 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-06-28 10:10:55,707 [Worker-2: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-28 10:10:55,722 [Worker-2: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-06-28 10:10:55,729 [Worker-2: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-28 10:10:55,731 [Worker-2: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-06-28 10:11:03,517 [Worker-8: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-28 10:11:03,521 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-06-28 10:11:03,526 [Worker-8: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-28 10:11:03,528 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-06-28 10:12:43,065 [Worker-2: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-28 10:12:43,066 [Worker-2: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-06-28 10:12:43,071 [Worker-2: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-28 10:12:43,072 [Worker-2: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-06-28 10:13:44,263 [Worker-4: Launching CreateTable] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-28 10:13:44,265 [Worker-4: Launching CreateTable] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-06-28 10:13:44,271 [Worker-4: Launching CreateTable] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-28 10:13:44,273 [Worker-4: Launching CreateTable] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-06-28 10:14:28,762 [Worker-4: Launching CreateTable] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-28 10:14:28,763 [Worker-4: Launching CreateTable] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-06-28 10:14:28,769 [Worker-4: Launching CreateTable] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-06-28 10:14:28,771 [Worker-4: Launching CreateTable] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-07-09 15:45:31,068 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-07-09 15:48:19,665 [Worker-4: Creating project "com.jsp.jdbc"] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.jsp.jdbc:com.jsp.jdbc:0.0.1-SNAPSHOT @ D:\JSPadvJAVA\com.jsp.jdbc\pom.xml.
+2024-07-09 15:48:23,134 [Worker-4: Creating project "com.jsp.jdbc"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /com.jsp.jdbc/src/main/java
+2024-07-09 15:48:23,136 [Worker-4: Creating project "com.jsp.jdbc"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /com.jsp.jdbc/src/main/resources
+2024-07-09 15:48:23,139 [Worker-4: Creating project "com.jsp.jdbc"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /com.jsp.jdbc/src/test/java
+2024-07-09 15:48:23,140 [Worker-4: Creating project "com.jsp.jdbc"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /com.jsp.jdbc/src/test/resources
+2024-07-09 15:48:23,780 [Worker-4: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-09 15:48:23,788 [Worker-4: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-07-09 15:48:23,795 [Worker-4: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-09 15:48:23,797 [Worker-4: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-07-09 15:48:55,452 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-07-09 15:49:11,163 [Worker-2: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2024-07-09 15:49:12,684 [Worker-2: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.jsp.jdbc:com.jsp.jdbc:0.0.1-SNAPSHOT @ D:\JSPadvJAVA\com.jsp.jdbc\pom.xml.
+2024-07-09 15:49:13,309 [Worker-2: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /com.jsp.jdbc/src/main/java
+2024-07-09 15:49:13,310 [Worker-2: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /com.jsp.jdbc/src/main/resources
+2024-07-09 15:49:13,311 [Worker-2: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /com.jsp.jdbc/src/test/java
+2024-07-09 15:49:13,312 [Worker-2: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /com.jsp.jdbc/src/test/resources
+2024-07-09 15:49:13,571 [Worker-2: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 1.00 sec, update config takes 0.00 sec 
+2024-07-09 15:49:13,772 [Worker-12: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-09 15:49:13,781 [Worker-12: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-07-09 15:49:13,788 [Worker-12: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-09 15:49:13,790 [Worker-12: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-07-09 15:49:57,782 [Worker-8: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-09 15:49:57,788 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-07-09 15:49:57,794 [Worker-8: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-09 15:49:57,795 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-07-09 15:51:33,867 [Worker-16: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.jsp.jdbc:com.jsp.jdbc:0.0.1-SNAPSHOT @ D:\JSPadvJAVA\com.jsp.jdbc\pom.xml.
+2024-07-09 15:51:34,283 [Worker-16: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-09 15:51:34,286 [Worker-16: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-07-09 15:51:34,293 [Worker-16: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-09 15:51:34,295 [Worker-16: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-07-09 15:52:42,567 [Worker-15: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-09 15:52:42,569 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-07-09 15:52:42,574 [Worker-15: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-09 15:52:42,578 [Worker-15: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-07-10 20:44:51,883 [Worker-0: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2024-07-23 14:42:05,645 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-07-23 14:42:28,591 [Worker-3: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-23 14:42:28,603 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-07-23 14:42:28,613 [Worker-3: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-23 14:42:28,615 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-07-23 14:42:29,809 [Worker-3: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-23 14:42:29,810 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-07-23 14:42:29,815 [Worker-3: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-23 14:42:29,818 [Worker-3: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-07-23 14:55:04,226 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-07-24 21:27:02,004 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-07-25 04:05:02,437 [Worker-3: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-07-27 19:32:44,795 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2024-07-27 19:32:48,048 [Worker-8: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-27 19:32:48,116 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-07-27 19:32:48,122 [Worker-8: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-27 19:32:48,124 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-07-27 19:32:49,737 [Worker-8: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-27 19:32:49,740 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-07-27 19:32:49,744 [Worker-8: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-27 19:32:49,745 [Worker-8: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-07-29 13:23:38,143 [Worker-3: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2024-07-29 13:23:38,587 [Worker-3: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Updating Gradle version information cache failed. Using outdated cache.
+2024-07-30 13:59:53,315 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-07-31 10:34:41,384 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-07-31 10:36:23,664 [Worker-1: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-31 10:36:23,674 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-07-31 10:36:23,684 [Worker-1: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-31 10:36:23,686 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-07-31 10:36:25,175 [Worker-1: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-31 10:36:25,177 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-07-31 10:36:25,182 [Worker-1: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-07-31 10:36:25,184 [Worker-1: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-07-31 16:40:22,054 [Worker-3: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-08-02 04:03:32,902 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-08-02 04:05:58,796 [Worker-7: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-08-02 04:05:58,869 [Worker-7: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-08-02 04:05:58,882 [Worker-7: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-08-02 04:05:58,884 [Worker-7: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-08-02 04:06:00,946 [Worker-5: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-08-02 04:06:00,967 [Worker-5: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-08-02 04:06:00,971 [Worker-5: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-08-02 04:06:00,972 [Worker-5: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-08-02 04:18:11,500 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-08-02 04:19:53,903 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345 [295])
+2024-08-02 04:19:53,909 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345
+2024-08-02 04:19:53,909 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\aopalliance-1.0.jar
+2024-08-02 04:19:53,910 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\guice-5.1.0.jar
+2024-08-02 04:19:53,911 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\httpclient-4.5.14.jar
+2024-08-02 04:19:53,911 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\httpcore-4.4.16.jar
+2024-08-02 04:19:53,912 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\jansi-2.4.0.jar
+2024-08-02 04:19:53,912 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\jcl-over-slf4j-1.7.36.jar
+2024-08-02 04:19:53,913 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-artifact-3.9.5.jar
+2024-08-02 04:19:53,913 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-builder-support-3.9.5.jar
+2024-08-02 04:19:53,913 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-compat-3.9.5.jar
+2024-08-02 04:19:53,914 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-core-3.9.5.jar
+2024-08-02 04:19:53,914 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-embedder-3.9.5.jar
+2024-08-02 04:19:53,915 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-model-3.9.5.jar
+2024-08-02 04:19:53,915 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-model-builder-3.9.5.jar
+2024-08-02 04:19:53,915 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-plugin-api-3.9.5.jar
+2024-08-02 04:19:53,916 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-repository-metadata-3.9.5.jar
+2024-08-02 04:19:53,916 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-resolver-api-1.9.16.jar
+2024-08-02 04:19:53,916 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-resolver-connector-basic-1.9.16.jar
+2024-08-02 04:19:53,917 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-resolver-impl-1.9.16.jar
+2024-08-02 04:19:53,917 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-resolver-named-locks-1.9.16.jar
+2024-08-02 04:19:53,918 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-resolver-provider-3.9.5.jar
+2024-08-02 04:19:53,918 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-resolver-spi-1.9.16.jar
+2024-08-02 04:19:53,918 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-resolver-transport-file-1.9.16.jar
+2024-08-02 04:19:53,918 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-resolver-transport-http-1.9.16.jar
+2024-08-02 04:19:53,919 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-resolver-transport-wagon-1.9.16.jar
+2024-08-02 04:19:53,919 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-resolver-util-1.9.16.jar
+2024-08-02 04:19:53,919 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-settings-3.9.5.jar
+2024-08-02 04:19:53,920 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-settings-builder-3.9.5.jar
+2024-08-02 04:19:53,921 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\maven-shared-utils-3.3.4.jar
+2024-08-02 04:19:53,921 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\org.eclipse.sisu.inject-0.3.5.jar
+2024-08-02 04:19:53,921 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\org.eclipse.sisu.plexus-0.3.5.jar
+2024-08-02 04:19:53,922 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\plexus-build-api-0.0.7.jar
+2024-08-02 04:19:53,923 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\plexus-cipher-2.0.jar
+2024-08-02 04:19:53,923 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\plexus-classworlds-2.7.0.jar
+2024-08-02 04:19:53,924 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\plexus-component-annotations-2.1.0.jar
+2024-08-02 04:19:53,925 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\plexus-interpolation-1.26.jar
+2024-08-02 04:19:53,925 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\plexus-sec-dispatcher-2.0.jar
+2024-08-02 04:19:53,925 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\plexus-utils-3.5.1.jar
+2024-08-02 04:19:53,926 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\wagon-file-3.5.3.jar
+2024-08-02 04:19:53,926 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\wagon-http-3.5.3.jar
+2024-08-02 04:19:53,926 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\wagon-http-shared-3.5.3.jar
+2024-08-02 04:19:53,927 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.eclipse.m2e.maven.runtime_3.9.500.20231113-2345\jars\wagon-provider-api-3.5.3.jar
+2024-08-02 04:19:53,930 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=com.google.guava_32.1.3.jre [10])
+2024-08-02 04:19:53,931 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\com.google.guava_32.1.3.jre.jar
+2024-08-02 04:19:53,931 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=slf4j.api_2.0.13 [514])
+2024-08-02 04:19:53,932 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\slf4j.api_2.0.13.jar
+2024-08-02 04:19:53,932 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=jakarta.inject.jakarta.inject-api_1.0.5 [22])
+2024-08-02 04:19:53,933 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\jakarta.inject.jakarta.inject-api_1.0.5.jar
+2024-08-02 04:19:53,933 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=jakarta.annotation-api_1.3.5 [20])
+2024-08-02 04:19:53,935 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\jakarta.annotation-api_1.3.5.jar
+2024-08-02 04:19:53,936 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.cli_1.6.0 [46])
+2024-08-02 04:19:53,937 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.apache.commons.cli_1.6.0.jar
+2024-08-02 04:19:53,937 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.commons-codec_1.16.0 [48])
+2024-08-02 04:19:53,940 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.apache.commons.commons-codec_1.16.0.jar
+2024-08-02 04:19:53,940 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=org.apache.commons.lang3_3.13.0 [53])
+2024-08-02 04:19:53,941 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\org.apache.commons.lang3_3.13.0.jar
+2024-08-02 04:19:53,941 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - getClasspathEntries(Bundle=com.google.guava.failureaccess_1.0.2 [11])
+2024-08-02 04:19:53,942 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.eclipse.m2e.core.internal.Bundles - 	Entry: C:\Users\bapan\.p2\pool\plugins\com.google.guava.failureaccess_1.0.2.jar
+2024-08-02 04:19:53,947 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.e.m.i.launch.MavenLaunchDelegate - Run build in "C:\Users\bapan\AppData\Local\Temp\m2e-archetypeGenerator3046831860458735027":
+2024-08-02 04:19:53,953 [Worker-2: Launching mavenrun-9425b61c-5ea2-4858-b0f8-1944b53ef058] INFO  o.e.m.i.launch.MavenLaunchDelegate -  mvn  -DarchetypeGroupId=org.apache.maven.archetypes -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=1.4 -DgroupId=com.eva -DartifactId=firstmaven -Dversion=0.0.1-SNAPSHOT -Dpackage=com.eva.firstmaven -DoutputDirectory=D:\JSPadvJAVA -Dstyle.color=always -U archetype:generate
+2024-08-02 04:20:14,584 [Worker-0: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Collecting project info '/pom.xml' D:\JSPadvJAVA\firstmaven\pom.xml
+2024-08-02 04:20:17,515 [Worker-0: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.eva:firstmaven:0.0.1-SNAPSHOT @ D:\JSPadvJAVA\firstmaven\pom.xml.
+2024-08-02 04:20:19,158 [Worker-0: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /firstmaven/src/main/java
+2024-08-02 04:20:19,159 [Worker-0: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /firstmaven/src/main/resources
+2024-08-02 04:20:19,199 [Worker-0: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /firstmaven/src/test/java
+2024-08-02 04:20:19,200 [Worker-0: Creating maven-archetype-quickstart] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /firstmaven/src/test/resources
+2024-08-02 04:20:19,355 [Worker-0: Creating maven-archetype-quickstart] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 4 sec
+2024-08-02 04:20:19,839 [Worker-11: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2024-08-02 04:20:19,840 [Worker-11: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\JSPadvJAVA\firstmaven\src\main\resources
+2024-08-02 04:20:19,848 [Worker-11: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2024-08-02 04:20:19,849 [Worker-11: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\JSPadvJAVA\firstmaven\src\test\resources
+2024-08-02 04:21:19,406 [Worker-2: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.eva:firstmaven:0.0.1-SNAPSHOT @ D:\JSPadvJAVA\firstmaven\pom.xml.
+2024-08-02 04:21:19,878 [Worker-2: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2024-08-02 04:21:19,879 [Worker-2: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\JSPadvJAVA\firstmaven\src\main\resources
+2024-08-02 04:21:19,886 [Worker-2: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2024-08-02 04:21:19,887 [Worker-2: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\JSPadvJAVA\firstmaven\src\test\resources
+2024-08-02 04:22:53,499 [Worker-11: Building] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.eva:firstmaven:0.0.1-SNAPSHOT @ D:\JSPadvJAVA\firstmaven\pom.xml.
+2024-08-02 04:22:53,674 [Worker-11: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/8.1.0/mysql-connector-j-8.1.0.pom
+2024-08-02 04:22:53,696 [Worker-11: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/8.1.0/mysql-connector-j-8.1.0.pom
+2024-08-02 04:22:53,751 [Worker-11: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/8.1.0/mysql-connector-j-8.1.0.jar
+2024-08-02 04:22:54,280 [Worker-11: Building] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/8.1.0/mysql-connector-j-8.1.0.jar
+2024-08-02 04:22:54,844 [Worker-11: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2024-08-02 04:22:54,845 [Worker-11: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\JSPadvJAVA\firstmaven\src\main\resources
+2024-08-02 04:22:54,855 [Worker-11: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2024-08-02 04:22:54,855 [Worker-11: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\JSPadvJAVA\firstmaven\src\test\resources
+2024-08-02 04:22:55,755 [Worker-0: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloading https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/8.1.0/mysql-connector-j-8.1.0-sources.jar
+2024-08-02 04:22:56,111 [Worker-0: Download sources and javadoc] INFO  o.e.m.c.i.e.AbstractTransferListenerAdapter - Downloaded https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/8.1.0/mysql-connector-j-8.1.0-sources.jar
+2024-08-02 04:22:56,116 [Worker-0: Download sources and javadoc] INFO  o.e.m.j.internal.DownloadSourcesJob - Downloaded sources for com.mysql:mysql-connector-j:8.1.0
+2024-08-02 06:07:34,452 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-08-02 20:53:14,033 [Worker-0: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-08-05 19:35:12,786 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2024-08-07 17:56:23,046 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-08-19 18:24:35,110 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2024-08-19 18:26:53,522 [Worker-13: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-08-19 18:26:53,535 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-08-19 18:26:53,546 [Worker-13: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-08-19 18:26:53,550 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-08-19 18:26:54,677 [Worker-13: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-08-19 18:26:54,679 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2024-08-19 18:26:54,683 [Worker-13: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (UTF-8 actually) to copy filtered resources, i.e. build is platform dependent!
+2024-08-19 18:26:54,685 [Worker-13: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\test\resources to target\test-classes
+2024-08-19 18:26:55,763 [Worker-13: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2024-08-19 18:26:55,763 [Worker-13: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\JSPadvJAVA\firstmaven\src\main\resources
+2024-08-19 18:26:55,771 [Worker-13: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Using 'UTF-8' encoding to copy filtered resources.
+2024-08-19 18:26:55,771 [Worker-13: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - skip non existing resourceDirectory D:\JSPadvJAVA\firstmaven\src\test\resources
+2024-08-21 20:49:04,953 [Worker-1: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
